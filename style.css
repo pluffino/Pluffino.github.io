@@ -507,8 +507,22 @@ main {
         0 10px 30px rgba(0, 0, 0, 0.30);
 }
 
-.card-image {
-    height: 155px;
+.card-image,
+.money-image {
+    width: 100%;
+    height: 155px !important;
+    max-height: 155px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.card-image img,
+.money-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .card-info {
